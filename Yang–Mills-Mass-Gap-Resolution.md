@@ -314,7 +314,7 @@ Note: No route, including those proposed in `V13.1`, currently gives an uncondit
 
 ## 12. Crosswalk to the source system and to the description 
 
-| Source system (`v7/v8.1`) | Status there | V13.1 lines | Change |
+| Source system (`v7/v8.1`) | Status there | Lines V13.1 | Change |
 | :--- | :--- | :--- | :--- |
 | A1 | `PROVEN-LIT` | L1 | unchanged |
 | K1 | `PROVEN-LEAN` | L3–L5 | sharp inequality added |
@@ -328,7 +328,7 @@ Note: No route, including those proposed in `V13.1`, currently gives an uncondit
 | HID | `HYPOTHESIS-OPEN` | L13, L14 | lemma proved; split |
 | T9 | `CONDITIONAL` | T9, T9-ladder | three routes |
 
-| Article hypothesis | JSON line |
+| Hypothesis | Lines V13.1 |
 | :---: | :--- |
 | A | S (with L8b absorbed) |
 | B | L8a |
@@ -388,7 +388,7 @@ Accordingly, `V13.1` is not a completed (finite) proof of the YMG. The status of
 
 [18] **Amos, D. E. (1974).** Computation of modified Bessel functions and their ratios. *Math. Comp.* 28, 239–251.
 
-[19] **Bhanot, G., & Creutz, M. (1981).** Variant actions and phase structure in lattice gauge theory. *Phys. Rev. D* 24, 3212–3217.
+[19] **Bhanot, G., & Creutz, M. (1981).** Variant actions and phase structure in lattice gauge theory. *Phys. Rev. D* 24, 3212–17.
 
 ---
 
